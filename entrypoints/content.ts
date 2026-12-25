@@ -23,10 +23,10 @@ import elementReady from 'element-ready';
 /** ツールチップにテキスト行を安全に設定する（innerHTMLを使わずXSSを防止） */
 const setTooltipLines = (el: HTMLElement, lines: string[]) => {
   el.textContent = '';
-  for (let i = 0; i < lines.length; i++) {
+  lines.forEach((line, i) => {
     if (i > 0) el.appendChild(document.createElement('br'));
-    el.appendChild(document.createTextNode(lines[i]));
-  }
+    el.appendChild(document.createTextNode(line));
+  });
 };
 
 export default defineContentScript({
