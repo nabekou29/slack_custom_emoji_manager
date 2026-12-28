@@ -35,11 +35,11 @@
         "@types/chrome": "^0.1.36",
         "@types/dropzone": "^5.7.9",
         "@wxt-dev/module-svelte": "^2.0.0",
-        "oxfmt": "^0.31.0",
+        "oxfmt": "^0.84.0",
         "oxlint": "^1.46.0",
         "sass": "^1.83.0",
         "svelte": "^5.0.0",
         "typescript": "^5.7.0",
-        "wxt": "^0.20.15"
+        "wxt": "^0.21.5"
     }
 }
